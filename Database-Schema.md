@@ -8,6 +8,8 @@
 | `username` | string | not null |
 | `password_digest` | string | not null |
 | `session_token` | string | not null |
+| `points` | integer | n/a | 
+| `vip` | boolean | not null | 
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
@@ -150,6 +152,11 @@
 | `cuisine_id` | string | not null | 
 | `restaurant_id` | integer | not null | 
 
+## `favorites` Joins: Users & Restaurants 
 
-
+| Column Name  | Data Type | Details | 
+| ------------ | --------- | ------- |
+| `id` | integer | primary key, not null |
+| `restaurant_id` | integer | not null | 
+| `user_id` | integer | not null | 
 
