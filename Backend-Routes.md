@@ -7,13 +7,13 @@
 
 ## API Endpoints 
 
-`users`
-`session`
-`restaurants`
-`reservations`
-`hours_of_operation`
-`reviews`
-`photos`
-`tags`
-`payment_options`
-`cuisine` 
+### `users`
+### `session`
+### `restaurants`
+### `reservations`
+### `hours_of_operation`
+### `reviews`
+### `photos`
+### `tags`
+### `payment_options`
+### `cuisine` 
