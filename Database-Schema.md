@@ -40,20 +40,24 @@
 
 | Column Name  | Data Type | Details | 
 | ------------ | --------- | ------- |
-| id | integer | not null | 
+| id | integer | primary key, not null | 
 | restaurant_id | integer | not null | 
 | user_id | integer | not null | 
 | party_size | integer | not null | 
 | date_and_time | datetime | not null | 
 | created_at | datetime | not null | 
 | updated_at | datetime | not null | 
+ 
+* index on restaurant_id
+* index on user_id
+* index on date_and_time 
 
 
 ## Reviews
 
 | Column Name  | Data Type | Details | 
 | ------------ | --------- | ------- |
-| id | integer | not null | 
+| id | integer | primary key, not null | 
 | restaurant_id | integer | not null | 
 | user_id | integer | not null | 
 | dine_date | datetime | not null | 
@@ -62,18 +66,61 @@
 | rating_food | integer | not null | 
 | rating_service | integer | not null | 
 | rating_ambiance | integer | not null | 
-| helfulness_votes | integer | not null | 
+| helpfulness_votes | integer | not null | 
+| created_at | datetime | not null | 
 
+* index at created_at 
+* index at helpfulness_votes 
+* index at restaurant_id 
 
-
-## Restaurants
-
-| Column Name  | Data Type | Details | 
-| ------------ | --------- | ------- |
-
-
-
-## Restaurants
+## Photos
 
 | Column Name  | Data Type | Details | 
 | ------------ | --------- | ------- |
+| id | integer | primary key, not null |
+| photo_url | string | not null | 
+| restaurant_id | integer | not null | 
+| user_id | integer | not null | 
+| caption | string | not null | 
+
+
+## Tags
+
+| Column Name  | Data Type | Details | 
+| ------------ | --------- | ------- |
+| id | integer | primary key, not null |
+| tag_title | string | not null | 
+
+
+## Joins: Tags & Restaurants
+
+| Column Name  | Data Type | Details | 
+| ------------ | --------- | ------- |
+| id | integer | primary key, not null |
+| tag_id | integer | not null | 
+| restaurant_id | integer | not null | 
+
+
+
+## Payment Options 
+
+| Column Name  | Data Type | Details | 
+| ------------ | --------- | ------- |
+| id | integer | primary key, not null |
+| payment_method | string | not null | 
+
+## Joins: Payment Options & Restaurants 
+
+| Column Name  | Data Type | Details | 
+| ------------ | --------- | ------- |
+| id | integer | primary key, not null |
+| payment_method_id | string | not null | 
+| restaurant_id | integer | not null | 
+
+
+
+## Photos
+
+| Column Name  | Data Type | Details | 
+| ------------ | --------- | ------- |
+| id | integer | primary key, not null |
