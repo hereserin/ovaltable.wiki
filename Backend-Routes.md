@@ -1,6 +1,6 @@
-(Backend Routes here) 
-
 # Backend Routes 
+
+
 
 ## HTML 
 * `GET /` `StaticPagesController#root`
@@ -8,6 +8,9 @@
 ## API Endpoints 
 
 ### `users`
+* `GET /api/users` - user info 
+* `POST /api/users` - sign up
+
 ### `session`
 ### `restaurants`
 ### `reservations`
