@@ -36,9 +36,44 @@
 * index on restaurant_name 
 
 
+## Reservations
+
+| Column Name  | Data Type | Details | 
+| ------------ | --------- | ------- |
+| id | integer | not null | 
+| restaurant_id | integer | not null | 
+| user_id | integer | not null | 
+| party_size | integer | not null | 
+| date_and_time | datetime | not null | 
+| created_at | datetime | not null | 
+| updated_at | datetime | not null | 
+
+
+## Reviews
+
+| Column Name  | Data Type | Details | 
+| ------------ | --------- | ------- |
+| id | integer | not null | 
+| restaurant_id | integer | not null | 
+| user_id | integer | not null | 
+| dine_date | datetime | not null | 
+| review_body | text | not null | 
+| rating_overall | integer | not null | 
+| rating_food | integer | not null | 
+| rating_service | integer | not null | 
+| rating_ambiance | integer | not null | 
+| helfulness_votes | integer | not null | 
 
 
 
-Users
+## Restaurants
+
+| Column Name  | Data Type | Details | 
+| ------------ | --------- | ------- |
+
+
+
+## Restaurants
+
 | Column Name  | Data Type | Details | 
 | ------------ | --------- | ------- |
