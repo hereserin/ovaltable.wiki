@@ -1,4 +1,4 @@
-Welcome to the ovaltable wiki!
+Welcome to the OvalTable wiki!
 
 ## OvalTable Design Documents: 
 * [MVP List ](https://github.com/hereserin/ovaltable/wiki/MVP-List)
