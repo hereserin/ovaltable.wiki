@@ -118,9 +118,36 @@
 | restaurant_id | integer | not null | 
 
 
-
-## Photos
+## Cuisines 
 
 | Column Name  | Data Type | Details | 
 | ------------ | --------- | ------- |
 | id | integer | primary key, not null |
+| cuisine_name | string | not null | 
+
+## Joins: Cuisines & Restaurants 
+
+| Column Name  | Data Type | Details | 
+| ------------ | --------- | ------- |
+| id | integer | primary key, not null |
+| cuisine_id | string | not null | 
+| restaurant_id | integer | not null | 
+
+
+## Hours of Operation 
+
+| Column Name  | Data Type | Details | 
+| ------------ | --------- | ------- |
+| id | integer | primary key, not null |
+| day_of_week | string | not null | 
+| time_block | integer | not null | 
+
+
+## Joins: Hours of Operation & Restaurants 
+
+| Column Name  | Data Type | Details | 
+| ------------ | --------- | ------- |
+| id | integer | primary key, not null |
+| hours_of_operation_id | string | not null | 
+| restaurant_id | integer | not null | 
+
