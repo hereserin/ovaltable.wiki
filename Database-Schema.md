@@ -22,6 +22,7 @@
 | ------------ | --------- | ------- |
 | `id`  | integer  | not null, primary key |
 | `restaurant_name` | string | not null |
+| `max_capacity` | integer | not null |
 | `dining_style` | string | not null | 
 | `phone_number` | string | not null | 
 | `website_url` | string | not null | 
