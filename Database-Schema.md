@@ -162,3 +162,4 @@
 | `restaurant_id` | integer | not null | 
 | `user_id` | integer | not null | 
 
+(...maybe will add a table of available timeslots that will take from hours of op and reservations, so that info can be directly asked for and used)
