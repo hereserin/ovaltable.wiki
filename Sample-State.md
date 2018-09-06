@@ -82,7 +82,13 @@
                 helpfulness_votes: 19, 
                 created_at: 2018-09-01, 
               },
-
-       }
-    }
+       },
+         ui: {
+           loading: true/false
+                },
+         errors: {
+           login: ["Incorrect username/password combination"],
+         },
+         session: { currentUserId: 1 }
+      }
 
