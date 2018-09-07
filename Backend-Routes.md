@@ -16,6 +16,7 @@
 * `POST /api/users` - log out 
 
 ### `restaurants`
+* `POST /api/restaurants` - create new restaurant
 * `GET /api/restaurants` - returns index of restaurants filtered by `data`/`params`
 * `GET /api/restaurant/:id` - returns a restaurant
 
