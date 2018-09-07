@@ -1,1 +1,4 @@
-(Frontend Routes and Components)
+# Frontend Routes and Components
+The components are organized as follows: 
+* Root
+** App 
