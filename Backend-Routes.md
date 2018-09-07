@@ -17,10 +17,18 @@
 
 ### `restaurants`
 * `GET /api/restaurants` - returns index of restaurants filtered by `data`/`params`
-
+* `GET /api/restaurant/:id` - returns a restaurant
 
 ### `reservations`
+* `GET /api/reservations` - return reservations list filtered by `data`/`params`
+* `GET /api/reservations/:id` - return a particular reservations
+* `POST /api/reservations` - create a new reservation 
+* `PATCH /api/reservations/:id` - edit a reservation
+* `DELETE /api/reservations/:id` - cancel a reservation
+
 ### `hours_of_operation`
+
+
 ### `reviews`
 ### `photos`
 ### `tags`
