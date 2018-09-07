@@ -12,7 +12,13 @@
 * `POST /api/users` - sign up
 
 ### `session`
+* `GET /api/session - login 
+* `POST /api/users - log out 
+
 ### `restaurants`
+* `GET /api/restaurants` - returns index of restaurants filtered by `data`/`params`
+
+
 ### `reservations`
 ### `hours_of_operation`
 ### `reviews`
