@@ -53,5 +53,5 @@
 ### `cuisine` 
 * `GET /api/restaurants/:id/cuisine` - list types of cuisines served at a particular restaurant 
 * `POST /api/restaurants/:id/cuisine` - add a cuisine to a restaurant 
-* `DELETE /api/cuisine/:id - delete a specified cuisine (from some restaurant)   
+* `DELETE /api/cuisine/:id` - delete a specified cuisine (from some restaurant)   
 
