@@ -28,9 +28,12 @@
 * `DELETE /api/reservations/:id` - cancel a reservation
 
 ### `hours_of_operation`
-* `GET /api/hours_of_operation` - re
+* `GET /api/hours_of_operation` - return hours_of_operation list filtered by `data`/`params`
 
 ### `reviews`
+* `GET /api/restaurants/:id/reviews` - return reviews list filtered by `data`/`params`
+* `POST /api/restaurant/:id/reviews` - post a new review
+
 ### `photos`
 ### `tags`
 ### `payment_options`
