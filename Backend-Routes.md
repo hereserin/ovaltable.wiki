@@ -27,7 +27,7 @@
 * `DELETE /api/reservations/:id` - cancel a reservation
 
 ### `hours_of_operation`
-
+* `GET /api/hours_of_operation` - re
 
 ### `reviews`
 ### `photos`
