@@ -17,7 +17,7 @@
            menu_brunch: "text of all types of dishes", 
            menu_lunch: null, 
            menu_dinner: "text of the dinner menu", 
-           menu_dessert: "text of the desert menu", 
+           menu_dessert: "text of the dessert menu", 
            },
          hours_of_operation: {
            1: { 
@@ -70,10 +70,6 @@
                 id: 2,
                 user_id: 7, 
                 dine_date: 2018-08-25, 
-                review_body: "            1: {
-                id: 1,
-                user_id: 5, 
-                dine_date: 2018-08-31, 
                 review_body: "Beautiful live jazz music, clean, very good food, beautiful ambience. A place to go!",
                 rating_overall: 5, 
                 rating_food: 5, 
