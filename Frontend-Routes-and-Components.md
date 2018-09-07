@@ -1,11 +1,34 @@
 # Frontend Routes and Components
 The components are organized as follows: 
-*  Root
- * * App 
- * * * NavBar 
- * * * (main component goes here) 
- * * * Footer 
+*  `Root`
+   * `App` 
+     * `NavBar`
+        * `/region`
+           * `RegionLocDropdown`
+        * `/user_dropdown`
+           * `UserDropdownMenu`
+        * `/user_cal`
+           * `UserCalendar`
+     * (main component goes here) 
+     * `Footer` 
 
 Main component routes: 
 
-*/
+* `/login`
+   * `SessionForm` 
+* `/signup`
+   * `SessionForm`
+* `/search`
+   * `SearchBar` 
+* `/top_area_cuisines`
+   * `TopCuisinesInArea`
+* `/featured_areas`
+   * `FeaturedAreasMenu`
+* `/international_featured_areas`
+   * `InternationalFeaturedAreasMenu`
+* `/restaurant/:restaurantId`
+   * `Restaurant`
+   * `ReviewsIndex`
+      * `ReviewsIndexItem`
+
+
