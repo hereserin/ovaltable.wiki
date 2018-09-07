@@ -12,8 +12,8 @@ The components are organized as follows:
      * (main component goes here) 
      * `Footer` 
 
-Main component routes: 
-
+### Main component routes: 
+homepage: 
 * `/login`
    * `SessionForm` 
 * `/signup`
@@ -26,9 +26,27 @@ Main component routes:
    * `FeaturedAreasMenu`
 * `/international_featured_areas`
    * `InternationalFeaturedAreasMenu`
+
+restaurant page: 
 * `/restaurant/:restaurantId`
    * `Restaurant`
+      * `RestaurantPhotos`
    * `ReviewsIndex`
       * `ReviewsIndexItem`
+   * `MakeReservationForm`
+
+restaurant search results: 
+* `/restaurants`
+   * `RestaurantIndexItem `
+      * `RestaurantPhotos`
+   * `SearchFilterSideBar `
+   * `SearchBar` 
+   * `SortByDropdown`
+
+user profile area: 
+* `/user_profile`
+   * `UpcomingReservations`
+
+
 
 
