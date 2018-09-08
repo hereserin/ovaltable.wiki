@@ -18,6 +18,8 @@
 * `POST /api/restaurants` - create new restaurant
 * `GET /api/restaurants` - returns index of restaurants filtered by `data`/`params`
 * `GET /api/restaurant/:id` - returns a restaurant
+* `PATCH /api/restaurant/:id` - edit a restaurant 
+* `DELETE /api/restaurant/:id` - delete a restaurant  
 
 ### `reservations`
 * `GET /api/restaurants/:id/reservations` - return reservations list for a restaurant 
