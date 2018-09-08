@@ -10,7 +10,9 @@
            websiteUrl: "mintons.com", 
            dressCode: "Smart Casual", 
            physicalAddress: "206 W 118th St New York, NY 10026", 
-           reviewIds: [ 1, 2 ]
+           reviewIds: [ 1, 2 ], 
+           hoursOfOperationIds: [ 1, 2, 3 ], 
+           reservationsIds: [ 1, 2, 3 ], 
            },
          hoursOfOperation: {
            1: { 
