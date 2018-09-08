@@ -40,12 +40,12 @@
 ### `photos`
 * `GET /api/restaurants/:id/photos` - returns photos for a restaurant 
 * `POST /api/restaurants/:id/photos` - post a photo for a restaurant 
-* `DELETE /api/photos/:id - delete a particular photo  
+* `DELETE /api/photos/:id` - delete a particular photo  
 
 ### `tags`
 * `GET /api/restaurants/:id/tags` - list all tags for a restaurant 
 * `POST /api/restaurants/:id/tags` - add a tag to a restaurant 
-* `DELETE /api/tags/:id - delete a tag 
+* `DELETE /api/tags/:id` - delete a tag 
 
 ### `cuisine` 
 * `GET /api/restaurants/:id/cuisine` - list types of cuisines served at a particular restaurant 
