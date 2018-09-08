@@ -24,5 +24,5 @@
 * Logged in users can add a restaurants to their Favorites 
 * A list of Favorites links is kept in a user's profile 
 
-### 5. Bonus: Discover/explore
-### 6. Bonus: points for bookings and usage of site
+### 6. Bonus: Discover/explore
+### 7. Bonus: points for bookings and usage of site
