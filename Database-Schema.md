@@ -8,8 +8,7 @@
 | `username` | string | not null |
 | `password_digest` | string | not null |
 | `session_token` | string | not null |
-| `points` | integer | n/a | 
-| `vip` | boolean | not null | 
+| `points` | integer | n/a |  
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
@@ -24,21 +23,27 @@
 | `restaurant_name` | string | not null |
 | `max_capacity` | integer | not null |
 | `restaurant_description` | text | not null | 
-| `dining_style` | string | not null | 
+| `dining_style_id` | integer | not null | 
 | `phone_number` | string | not null | 
 | `website_url` | string | not null | 
-| `dress_code` | string | not null | 
-| `executive_chef` | string | not null | 
+| `dress_code_id` | integer | not null | 
 | `physical_address` | string | not null | 
-| `parking_details` | text | n/a |
-| `menu_standard` | text | n/a | 
-| `menu_breakfast` | text | n/a | 
-| `menu_brunch` | text | n/a | 
-| `menu_lunch` | text | n/a | 
-| `menu_dinner` | text | n/a | 
 
 * index on `restaurant_name` 
 
+## `dining_styles` 
+
+| Column Name  | Data Type | Details | 
+| ------------ | --------- | ------- |
+| `id` | integer | primary key, not null | 
+| `dining_style` | string | not null | 
+
+## `dress_codes` 
+
+| Column Name  | Data Type | Details | 
+| ------------ | --------- | ------- |
+| `id` | integer | primary key, not null | 
+| `dress_code` | string | not null | 
 
 ## `reservations`
 
@@ -120,24 +125,6 @@
 | `id` | integer | primary key, not null |
 | `tag_id` | integer | not null | 
 | `restaurant_id` | integer | not null | 
-
-
-
-## `payment_options` 
-
-| Column Name  | Data Type | Details | 
-| ------------ | --------- | ------- |
-| `id` | integer | primary key, not null |
-| `payment_method` | string | not null | 
-
-## Joins: Payment Options & Restaurants 
-
-| Column Name  | Data Type | Details | 
-| ------------ | --------- | ------- |
-| `id` | integer | primary key, not null |
-| `payment_method_id` | string | not null | 
-| `restaurant_id` | integer | not null | 
-
 
 ## `cuisines` 
 
