@@ -45,11 +45,6 @@
 * `POST /api/restaurants/:id/tags` - add a tag to a restaurant 
 * `DELETE /api/tags/:id - delete a tag 
 
-### `payment_options`
-* `GET /api/restaurants/:id/payment_options` - list payment options for a restaurant 
-* `POST /api/restaurants/:id/payment_options` - add a payment option to a restaurant 
-* `DELETE /api/payment_options/:id - delete a specified payment option  
-
 ### `cuisine` 
 * `GET /api/restaurants/:id/cuisine` - list types of cuisines served at a particular restaurant 
 * `POST /api/restaurants/:id/cuisine` - add a cuisine to a restaurant 
