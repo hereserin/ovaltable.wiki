@@ -5,19 +5,15 @@
            restaurant_name: Mintons,
            max_capacity: 100,
            restaurant_description: "The place to be for a great dining experience and a live show!",
-           dinging_style: "Casual Elegant", 
+           dining_style: "Casual Elegant", 
            phone_number: "777-777-7777",
            website_url: "mintons.com", 
            dress_code: "Smart Casual", 
-           executive_chef: "Jane Doe",
            physical_address: "206 W 118th St New York, NY 10026", 
-           parking_details: "There are multiple garages in the area 118 between St Nicholas and 8th Ave and 122 and St Nicholas are the closest", 
-           menu_standard: null, 
-           menu_breakfast: null, 
-           menu_brunch: "text of all types of dishes", 
-           menu_lunch: null, 
-           menu_dinner: "text of the dinner menu", 
-           menu_dessert: "text of the dessert menu", 
+           reviewIds: [
+              1, 
+              2
+           ]
            },
          hours_of_operation: {
            1: { 
