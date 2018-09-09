@@ -140,6 +140,7 @@
 | `id` | integer | primary key, not null |
 | `cuisine_id` | string | not null | 
 | `restaurant_id` | integer | not null | 
+(note: a joins table exists so a restaurant can serve multiple cuisines) 
 
 ## `favorites` Joins: Users & Restaurants 
 
