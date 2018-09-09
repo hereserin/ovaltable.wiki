@@ -28,8 +28,19 @@
 | `website_url` | string | not null | 
 | `dress_code_id` | integer | not null | 
 | `physical_address` | string | not null | 
+| `region_key_id` | integer | not null |
 
 * index on `restaurant_name` 
+* index on `dining_style_id` 
+* index on `dress_code_id` 
+* index on `region_key__id`
+
+## `region_key` 
+
+| Column Name  | Data Type | Details | 
+| ------------ | --------- | ------- |
+| `id` | integer | primary key, not null | 
+| `region_key` | string | not null | 
 
 ## `dining_styles` 
 
@@ -151,4 +162,4 @@
 | `restaurant_id` | integer | not null | 
 | `user_id` | integer | not null | 
 
-(...maybe will add a table of available timeslots that will take from hours of op and reservations, so that info can be directly asked for and used)
+(...maybe will add a table of available timeslots that will take from hours of op and reservations, so that info can be directly asked for and used...or deal with this using logic in a selector in frontend?)
