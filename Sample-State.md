@@ -2,7 +2,8 @@
 
     {
        entities: {
-         restaurant: {
+         restaurants: {
+          47: {
            id: 47,
            restaurantName: Mintons,
            maxCapacity: 100,
@@ -15,7 +16,8 @@
            reviewIds: [ 1, 2 ], 
            hoursOfOperationIds: [ 1, 2, 3 ], 
            reservationsIds: [ 1, 2, 3 ], 
-           },
+           }
+         },
          hoursOfOperation: {
            1: { 
                id: 1, 
