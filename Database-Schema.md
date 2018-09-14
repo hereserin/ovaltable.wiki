@@ -31,7 +31,6 @@
 | `physical_address` | string | not null | 
 | `region_key_id` | integer | not null |
 | `image_thumbnail_url` | string | not null | 
-| `average_rating` | integer | not null | 
 
 * index on `restaurant_name` 
 * index on `dining_style_id` 
