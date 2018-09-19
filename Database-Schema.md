@@ -67,6 +67,7 @@
 | `user_id` | integer | not null | 
 | `party_size` | integer | not null | 
 | `date_and_time` | datetime | not null | 
+| `time_block` | integer | not null |
 | `duration` | integer | not null |
 | `created_at` | datetime | not null | 
 | `updated_at` | datetime | not null | 
