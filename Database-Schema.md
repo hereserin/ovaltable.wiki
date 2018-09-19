@@ -93,6 +93,13 @@
 | `hours_of_operation_id` | string | not null | 
 | `restaurant_id` | integer | not null | 
 
+## Joins: Hours of Operation & Reservations 
+
+| Column Name  | Data Type | Details | 
+| ------------ | --------- | ------- |
+| `id` | integer | primary key, not null |
+| `hours_of_operation_id` | string | not null | 
+| `reservation_id` | integer | not null | 
 
 ## `reviews`
 
